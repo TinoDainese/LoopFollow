@@ -254,7 +254,7 @@ struct GlucoseSnapshot: Codable, Equatable, Hashable {
             unit: unit,
             isNotLooping: isNotLooping,
             cgmSensorState: cgmSensorState,
-            showRenewalOverlay: value,
+            showRenewalOverlay: value
         )
     }
 
