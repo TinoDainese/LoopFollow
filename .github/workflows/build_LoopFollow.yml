@@ -13,6 +13,9 @@ env:
   UPSTREAM_BRANCH: ${{ github.ref_name }} # branch on upstream repository to sync from (replace with specific branch name if needed)
   TARGET_BRANCH: ${{ github.ref_name }} # target branch on fork to be kept in sync
   FASTLANE_SKIP_UPDATE_CHECK: true
+  LANG: en_US.UTF-8
+  LC_ALL: en_US.UTF-8
+  RUBYOPT: -EUTF-8
 
 jobs:
   # use a single runner for these sequential steps
